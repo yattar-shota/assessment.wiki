@@ -4,5 +4,4 @@
 
 あなたの名前を入力して、診断するボタンをおしてください。
 
-[こちらのリンクから遊べます。]
-(https://yattar-web-develop.github.io/assessment/assessment.html)
+[こちらのリンクから遊べます。](https://yattar-web-develop.github.io/assessment/assessment.html)
